@@ -3,6 +3,7 @@
     "https://denopkg.com/": "https://cdn.jsdelivr.net/gh/",
     "deco/": "https://cdn.jsdelivr.net/gh/deco-cx/deco@1.109.0/",
     "apps/": "https://cdn.jsdelivr.net/gh/deco-cx/apps@0.64.26/",
+    "https://cdn.jsdelivr.net/gh/deco-cx/apps@0.64.26/website/loaders/secretString.ts": "./security/disableSecretString.ts",
     "$fresh/": "https://deno.land/x/fresh@1.7.3/",
     "preact": "npm:preact@10.23.1",
     "preact-render-to-string": "npm:preact-render-to-string@6.4.2",
